@@ -19,10 +19,7 @@ return [
 
     'allowed_methods' => ['*'],
     
-    'allowed_origins' => [
-        'http://localhost:3000',  // Frontend Next.js
-        'http://127.0.0.1:3000',
-    ],// Allow all origins untuk development
+    'allowed_origins' => ['*'], // Allow ALL for dev
 
     'allowed_origins_patterns' => [],
 
@@ -32,6 +29,6 @@ return [
 
     'max_age' => 0,
 
-    'supports_credentials' => true,
+    'supports_credentials' => false, // Set false when using *
 
 ];

@@ -42,6 +42,7 @@ RUN composer install --no-dev --optimize-autoloader --no-interaction
 
 # Copy and set up entrypoint script
 COPY docker/entrypoint.sh /usr/local/bin/entrypoint.sh
+RUN sed -i 's/\r$//' /usr/local/bin/entrypoint.sh
 RUN chmod +x /usr/local/bin/entrypoint.sh
 
 # Expose port 9000 for PHP-FPM
